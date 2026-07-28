@@ -5,7 +5,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 echo 'Cloning repository'
-                git 'https://github.com/Priya-Kes/Priya_Devops.git'
+                git 'https://github.com/Priya-Kes/Priya_Devops/blob/main/Jenkinsfile'
             }
         }
 
